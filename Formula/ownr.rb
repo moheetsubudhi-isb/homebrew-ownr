@@ -31,8 +31,8 @@ class Ownr < Formula
   # user compiles is the bytes PyPI attested to rather than a tarball of a
   # branch. `tests/test_homebrew_formula.py` re-fetches this version's sdist
   # digest from the PyPI JSON API and compares it with the sha256 below.
-  url "https://files.pythonhosted.org/packages/bd/d3/44ea7ded860c25cc7d95b846e64c88cf6b4cc5ef3145b31d98a7072ef938/ownr-0.2.0b15.tar.gz"
-  sha256 "5ed3a602def88e9099de1402b0518f10b1ce8970a4911c88d8ea19525caf6f0b"
+  url "https://files.pythonhosted.org/packages/d5/79/65a85825a94fffbd111b127de8b01e226f0e1418b52da382e1b31fc07700/ownr-0.3.0.tar.gz"
+  sha256 "06a312f10952f68fb5c56b33f116a527a956151ec0c3991b0558532f22eac89a"
   # No `license` stanza. `pyproject.toml` declares no license and the PyPI
   # metadata carries none, so there is nothing true to write here. `brew audit
   # --strict` will flag its absence and that finding is correct: the fix is to
